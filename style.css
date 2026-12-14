@@ -24,7 +24,7 @@ footer{padding:32px 0;border-top:1px solid #ced8e6;flex-wrap:wrap}
 .contact p{font-size:20px;margin-bottom:42px}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:36px;padding:42px 0 0}figure{width:min(75%,360px);margin:auto}h1{font-size:min(13.6vw,86px)}.awards{grid-template-columns:1fr}nav{gap:16px}header img{width:88px;height:60px}.actions{gap:17px;font-size:15px;flex-wrap:wrap}.primary{padding:13px 16px}header{height:75px}footer{gap:14px;font-size:15px}}
 @media(max-width:560px){nav{font-size:14px;gap:12px}nav a:last-child{padding:10px}header img{width:74px;height:50px}#education{padding:44px 0}.awards article{padding:20px}}
-@media(max-width:380px){nav a:first-child{display:none}}
+
 #work {padding:clamp(48px,7vw,96px) 0}
 #work .work-title {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:36px}
 #work h2 {margin:0}
@@ -70,3 +70,25 @@ footer{padding:32px 0;border-top:1px solid #ced8e6;flex-wrap:wrap}
 
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.to-top{position:fixed;z-index:3;right:20px;bottom:22px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#1653cc;color:white;box-shadow:0 4px 18px #091d4140;border:2px solid white;visibility:hidden;opacity:0;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
+.to-top.visible{visibility:visible;opacity:1;transform:none}
+.to-top svg{transition:transform .2s}
+.to-top:hover svg,.to-top:focus-visible svg{transform:translateY(-3px)}
+.to-top:active svg{transform:translateY(-6px)}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #00855a0d;transform:scale(1.08)}}
+@media(prefers-reduced-motion:no-preference){.status:before{animation:pulse 2.8s ease-in-out infinite}}
+footer{padding-right:56px}
+.catalogue{padding:42px 0}
+.catalogue article{padding:44px 0;border-top:1px solid #c9d5e5}
+.catalogue p{max-width:75ch}
+.console{background:#0c1b34;color:white;border-radius:14px;padding:clamp(16px,4vw,42px);margin:26px 0}
+.switches,.readings{display:flex;gap:12px;margin-bottom:24px}
+.console button{padding:12px;color:#d5e6ff;border-radius:6px;background:#19385e}
+.console [aria-pressed=true]{background:#d5e6ff;color:#102748}
+.readings button{flex:1;text-align:left}
+.readings strong{display:block;font-size:24px}
+.finding p{color:#d5e6ff}
+.bars{display:flex;align-items:end;height:90px;gap:5px;margin:12px 0}
+.bars span{background:#8fe7d4;flex:1}
+@media(max-width:600px){.readings{flex-direction:column}.readings strong{float:right;font-size:17px}.to-top{right:9px;bottom:12px}.catalogue h2{font-size:31px}.switches{gap:6px}.console button{font-size:14px}}
